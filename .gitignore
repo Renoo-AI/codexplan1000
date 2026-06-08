@@ -7,3 +7,5 @@ dist
 output/playwright
 *.tsbuildinfo
 npm-debug.log*
+
+.vercel
